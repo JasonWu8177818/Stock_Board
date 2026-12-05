@@ -26,9 +26,12 @@ if (Get-ScheduledTask -TaskName $taskName -ErrorAction SilentlyContinue) {
 # Trigger 1: Mon-Fri 09:00, repeat every 10 min until 13:30 (4h30m).
 # Trigger 2: Mon-Fri 14:00 close snapshot.
 $weekdays = "Monday","Tuesday","Wednesday","Thursday","Friday"
-$trigger1 = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $weekdays -At 09:00 `
-  -RepetitionInterval (New-TimeSpan -Minutes 10) `
-  -RepetitionDuration (New-TimeSpan -Hours 4 -Minutes 30)
+$trigger1 = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $weekdays -At 09:00
+# 注意：-RepetitionInterval / -RepetitionDuration 不能直接掛在 -Weekly
+# 觸發器上（部分 Windows 會報 AmbiguousParameterSet），改在建立後設定。
+$trigger1.Repetition.Interval = "PT10M"
+$trigger1.Repetition.Duration = "PT4H30M"
+$trigger1.Repetition.StopAtDurationEnd = $true
 $trigger2 = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $weekdays -At 14:00
 
 $action = New-ScheduledTaskAction -Execute "cmd.exe" `
