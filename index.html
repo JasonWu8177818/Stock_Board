@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>證券持股自動報價</title>
+<style>
+  body{font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;color:#222;background:#f6f7f9;line-height:1.6}
+  header{background:#1a2a44;color:#fff;padding:16px 20px}
+  header h1{margin:0;font-size:20px}
+  header p{margin:4px 0 0;color:#cdd7e6;font-size:13px}
+  main{max-width:720px;margin:0 auto;padding:16px}
+  section{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px 16px}
+  table{border-collapse:collapse;width:100%;font-size:15px}
+  th,td{border:1px solid #ddd;padding:6px 8px;text-align:left}
+  th{background:#f5f5f5;white-space:nowrap}
+  .num{text-align:right;white-space:nowrap}
+  .up{color:#c00}.down{color:#0a7d2c}
+  .muted{color:#666;font-size:13px}
+  .stale{color:#b26a00}
+</style>
+</head>
+<body>
+<header><h1>證券持股自動報價</h1><p>資料來源：Yahoo Finance（公開端點，免 API Key、免訂閱）｜報價約延遲 15 分鐘，僅供參考</p></header>
+<main>
+<section>
+<p id="status" class="muted">載入中…</p>
+<table>
+<thead><tr><th>代號</th><th>名稱</th><th class="num">價格</th><th class="num">前收</th><th class="num">漲跌幅</th><th>報價日期</th><th>更新時間</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="muted">GitHub Actions 於交易日 09:00–13:50 每 10 分鐘、14:00 收盤各抓一次；週末／假日顯示最近一個交易日的報價，並標示為非當日價。原始檔：<a href="./prices.json">prices.json</a></p>
+</section>
+</main>
+<script>
+fetch("./prices.json")
+  .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(function(d){
+    document.getElementById("status").textContent =
+      "資料來源：" + d.source + "｜產生時間：" + d.generatedAt;
+    var tb = document.getElementById("rows");
+    d.prices.forEach(function(p){
+      var tr = document.createElement("tr");
+      var pct = (p.changePct === null || p.changePct === undefined) ? "—" : (p.changePct > 0 ? "+" : "") + p.changePct + "%";
+      var cls = (p.changePct === null || p.changePct === undefined) ? "" : (p.changePct >= 0 ? "up" : "down");
+      var stale = p.stale ? ' <span class="stale">（非當日價）</span>' : "";
+      tr.innerHTML =
+        "<td>" + p.symbol + "</td><td>" + p.name + "</td>" +
+        '<td class="num">' + p.price + "</td>" +
+        '<td class="num">' + (p.prevClose === null || p.prevClose === undefined ? "—" : p.prevClose) + "</td>" +
+        '<td class="num ' + cls + '">' + pct + "</td>" +
+        "<td>" + (p.quoteDate || "—") + stale + "</td>" +
+        "<td>" + (p.fetchedAt || "—") + "</td>";
+      tb.appendChild(tr);
+    });
+  })
+  .catch(function(e){
+    document.getElementById("status").textContent = "載入失敗：" + e.message + "（prices.json 尚未產生或不在同一目錄）";
+  });
+</script>
+</body>
+</html>
