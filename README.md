@@ -135,7 +135,7 @@ tail -f ~/Library/Logs/stock-price-fetch.log
 
 ## 看板怎麼用這份報價
 
-證券持股損益看板只要定時讀這個公開檔案即可：
+證券部位損益看板（My_Stock_DashBoard）只要定時讀這個公開檔案即可：
 
 ```
 https://JasonWu8177818.github.io/stock-board-auto-price/prices.json
