@@ -22,6 +22,8 @@
 | `index.html` | GitHub Pages 用的小頁面，相對路徑讀 `./prices.json`，無外部依賴 |
 | `.github/workflows/fetch-prices.yml` | GitHub Actions 排程 |
 | `scripts/run-local.sh` | Mac 本機執行腳本（寫 log 到 `~/Library/Logs/stock-price-fetch.log`） |
+| `scripts/run-local.bat` | Windows 本機執行腳本（寫 log 到 `%USERPROFILE%\Logs\stock-price-fetch.log`） |
+| `scripts/setup-windows.ps1` | Windows 一鍵安裝工作排程器（Task Scheduler）排程 |
 | `scripts/com.stockboard.pricefetch.plist` | Mac launchd 排程設定 |
 | `scripts/install-mac.sh` | Mac 一鍵安裝 launchd 排程 |
 | `.gitignore` | 忽略 `__pycache__/`、`.DS_Store`、log |
@@ -35,6 +37,31 @@
 每次執行後，若 `prices.json` 或 `history.jsonl` 有變動就自動 commit 並 push
 （commit 訊息 `chore: update prices [skip ci]`），沒變動就不提交。
 Actions 需要 `permissions: contents: write` 才能 push，workflow 已設定。
+
+## Windows 本機版
+
+先裝好兩樣東西：Python 3（[python.org 下載](https://www.python.org/downloads/)，安裝時勾選 **Add python.exe to PATH**）和 Git，接著：
+
+```powershell
+git clone https://github.com/JasonWu8177818/Stock_Board.git
+cd Stock_Board
+```
+
+再用**系統管理員身分**開 PowerShell，執行：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\setup-windows.ps1
+```
+
+它會建立一個名為 `StockBoardPriceFetch` 的工作排程器工作：週一至週五 09:00–13:30 每 10 分鐘、14:00 各跑一次，報價寫進 `prices.json`，log 在 `%USERPROFILE%\Logs\stock-price-fetch.log`。驗證方式：
+
+```powershell
+Get-ScheduledTask -TaskName StockBoardPriceFetch | Select TaskName, State
+```
+
+手動測試一次：直接點兩下 `scripts\run-local.bat`，再看 `prices.json` 有沒有更新。
+
+> 注意：`fetch_prices.py` 本身是純 Python 標準函式庫，Mac、Windows、Linux 都能跑；只有「排程」分平台，Mac 用 launchd、Windows 用工作排程器。
 
 ## Mac 本機版
 
@@ -99,7 +126,7 @@ tail -f ~/Library/Logs/stock-price-fetch.log
 證券持股損益看板只要定時讀這個公開檔案即可：
 
 ```
-https://JasonWu8177818.github.io/Stock_Board/prices.json
+https://JasonWu8177818.github.io/stock-board-auto-price/prices.json
 ```
 
 對照 `quoteDate` 寫入當日價格，`stale` 為 true 時照舊顯示但標示為非當日價；
