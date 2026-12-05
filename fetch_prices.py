@@ -3,7 +3,10 @@
 
 Reads symbols.json, fetches each symbol's latest quote from Yahoo Finance's
 public v8 chart endpoint (query1, falling back to query2), and writes
-prices.json atomically. Also appends one JSON line per successful symbol to
+prices.json atomically, plus a JSONP twin prices.js
+(window.STOCK_BOARD_PRICES) so a locally opened (file://) dashboard can load
+the prices with a <script> tag — browsers block fetch() from file:// pages.
+Also appends one JSON line per successful symbol to
 history.jsonl.
 
 Staleness rule (mirrors the existing 00662 alert hook): the quote's own date
@@ -40,6 +43,7 @@ UTC = timezone.utc
 BASE_DIR = Path(__file__).resolve().parent
 SYMBOLS_FILE = BASE_DIR / "symbols.json"
 PRICES_FILE = BASE_DIR / "prices.json"
+PRICES_JS_FILE = BASE_DIR / "prices.js"
 HISTORY_FILE = BASE_DIR / "history.jsonl"
 
 HOSTS = ("query1.finance.yahoo.com", "query2.finance.yahoo.com")
@@ -150,6 +154,15 @@ def main():
                    encoding="utf-8")
     tmp.replace(PRICES_FILE)
 
+    # JSONP twin for file:// pages: browsers block fetch() from a locally
+    # opened HTML file, but a <script> tag is not subject to CORS, so the
+    # dashboard loads this file as a script instead of fetching prices.json.
+    tmp_js = PRICES_JS_FILE.with_suffix(".js.tmp")
+    tmp_js.write_text("window.STOCK_BOARD_PRICES = " +
+                      json.dumps(payload, ensure_ascii=False) + ";\n",
+                      encoding="utf-8")
+    tmp_js.replace(PRICES_JS_FILE)
+
     # Append one JSON line per successful symbol.
     with HISTORY_FILE.open("a", encoding="utf-8") as f:
         for e in entries:
@@ -164,7 +177,7 @@ def main():
     summary = f"OK {len(entries)}/{len(symbols)} symbols: " + ", ".join(parts)
     if failed:
         summary += f" | failed: {', '.join(failed)}"
-    summary += " -> prices.json"
+    summary += " -> prices.json + prices.js"
     print(summary)
     return 0
 
