@@ -55,7 +55,12 @@ fetch("./prices.json")
     });
   })
   .catch(function(e){
-    document.getElementById("status").textContent = "載入失敗：" + e.message + "（prices.json 尚未產生或不在同一目錄）";
+    var status = document.getElementById("status");
+    if (location.protocol === "file:") {
+      status.innerHTML = "載入失敗：你是直接用檔案總管點開這個檔案（網址是 file://），瀏覽器不允許這樣讀取 prices.json。請改用網址開啟：<a href=\"https://jasonwu8177818.github.io/Stock_Board/\">https://jasonwu8177818.github.io/Stock_Board/</a>";
+    } else {
+      status.textContent = "載入失敗：" + e.message + "（prices.json 尚未產生或不在同一目錄，請按重新整理再試一次）";
+    }
   });
 </script>
 </body>
