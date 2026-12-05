@@ -1,1 +1,188 @@
-77u/IyBTdG9jayBCb2FyZCDoh6rli5XloLHlg7kg4oCUIFdpbmRvd3Mg5LiA6Y215a6J6KOd6IWz5pys77yI5YWo6Ieq5YuV77yJCiMKIyDnlKjms5XvvIjku6Xns7vntbHnrqHnkIblk6HouqvliIbplosgUG93ZXJTaGVsbO+8jOiyvOS4iuS4i+mdoumAmeihjOWNs+WPr++8ie+8mgojICAgaXJtIGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9KYXNvbld1ODE3NzgxOC9TdG9ja19Cb2FyZC9tYWluL3NjcmlwdHMvaW5zdGFsbC1hbGwucHMxIHwgaWV4CiMKIyDlroPmnIPkvp3luo/lgZrlrozvvJoKIyAgIDEuIOaqouafpeaYr+WQpueCuuezu+e1seeuoeeQhuWToe+8jOS4jeaYr+WwseiHquWLleimgeaxguaPkOWNh+asiumZkO+8iFVBQ++8iQojICAgMi4g5qqi5risIFB5dGhvbiAz77yM5rKS5pyJ5bCx5a6J6KOd77yI5YWI6KmmIHdpbmdldO+8jOWkseaVl+aUueebtOaOpeS4i+i8ieWumOaWueWuieijneaqlO+8iQojICAgMy4g5qqi5risIEdpdO+8jOaykuacieWwseWuieijne+8iOWFiOippiB3aW5nZXTvvIzlpLHmlZfmlLnnm7TmjqXkuIvovInvvIkKIyAgIDQuIOW+niBHaXRIdWIg5ouJ5Y+WIFN0b2NrX0JvYXJkIOeoi+W8j+acrOmrlO+8iOW3suacieWwsSBnaXQgcHVsbCDmm7TmlrDvvIkKIyAgIDUuIOW7uueri+W3peS9nOaOkueoi+WZqOaOkueoi++8iOmAseS4gOiHs+mAseS6lCAwOTowMC0xMzozMCDmr48gMTAg5YiG6ZCY44CBMTQ6MDAg5ZCE6LeR5LiA5qyh77yJCiMgICA2LiDnq4vliLvmiYvli5Xot5HkuIDmrKHmipPlg7nvvIzkuKbljbDlh7rloLHlg7npqZforYkKIyDlhajnqIvkuI3pnIDopoHmiYvli5Xoo53ku7vkvZXmnbHopb/vvIzoo53lroznm7TmjqXlj6/nlKjjgIIKCiRFcnJvckFjdGlvblByZWZlcmVuY2UgPSAiU3RvcCIKY2hjcCA2NTAwMSB8IE91dC1OdWxsCgokUmVwb1VybCAgPSAiaHR0cHM6Ly9naXRodWIuY29tL0phc29uV3U4MTc3ODE4L1N0b2NrX0JvYXJkLmdpdCIKJFRhcmdldERpciA9IEpvaW4tUGF0aCAkZW52OlVTRVJQUk9GSUxFICJTdG9ja19Cb2FyZCIKJFRhc2tOYW1lICA9ICJTdG9ja0JvYXJkUHJpY2VGZXRjaCIKCmZ1bmN0aW9uIFdyaXRlLVN0ZXAoJG1zZykgeyBXcml0ZS1Ib3N0ICIiOyBXcml0ZS1Ib3N0ICI9PSAkbXNnID09IiAtRm9yZWdyb3VuZENvbG9yIEN5YW4gfQpmdW5jdGlvbiBXcml0ZS1PaygkbXNnKSAgIHsgV3JpdGUtSG9zdCAiICBbT0tdICRtc2ciIC1Gb3JlZ3JvdW5kQ29sb3IgR3JlZW4gfQpmdW5jdGlvbiBXcml0ZS1JbmZvKCRtc2cpIHsgV3JpdGUtSG9zdCAiICAkbXNnIiB9CmZ1bmN0aW9uIFdyaXRlLVdhcm4oJG1zZykgeyBXcml0ZS1Ib3N0ICIgIFvms6jmhI9dICRtc2ciIC1Gb3JlZ3JvdW5kQ29sb3IgWWVsbG93IH0KCmZ1bmN0aW9uIFJlZnJlc2gtUGF0aCB7CiAgJG1hY2hpbmUgPSBbRW52aXJvbm1lbnRdOjpHZXRFbnZpcm9ubWVudFZhcmlhYmxlKCJQYXRoIiwgIk1hY2hpbmUiKQogICR1c2VyICAgID0gW0Vudmlyb25tZW50XTo6R2V0RW52aXJvbm1lbnRWYXJpYWJsZSgiUGF0aCIsICJVc2VyIikKICAkZW52OlBhdGggPSAiJG1hY2hpbmU7JHVzZXIiCn0KCmZ1bmN0aW9uIFRlc3QtUHl0aG9uIHsKICBmb3JlYWNoICgkY21kIGluIEAoInB5dGhvbiIsICJweSIpKSB7CiAgICB0cnkgewogICAgICAkdiA9ICYgJGNtZCAtLXZlcnNpb24gMj4kbnVsbAogICAgICBpZiAoJExBU1RFWElUQ09ERSAtZXEgMCAtYW5kICR2IC1tYXRjaCAiUHl0aG9uIDNcLihcZCspIikgeyByZXR1cm4gJHRydWUgfQogICAgfSBjYXRjaCB7IH0KICB9CiAgZm9yZWFjaCAoJHAgaW4gQCgiJGVudjpMT0NBTEFQUERBVEFcUHJvZ3JhbXNcUHl0aG9uXFB5dGhvbjMxMlxweXRob24uZXhlIiwKICAgICAgICAgICAgICAgICAgICIkZW52OlByb2dyYW1GaWxlc1xQeXRob24zMTJccHl0aG9uLmV4ZSIsCiAgICAgICAgICAgICAgICAgICAiJGVudjpQcm9ncmFtRmlsZXNcUHl0aG9uMzExXHB5dGhvbi5leGUiKSkgewogICAgaWYgKFRlc3QtUGF0aCAkcCkgewogICAgICAkZGlyID0gU3BsaXQtUGF0aCAkcAogICAgICBpZiAoJGVudjpQYXRoIC1ub3RsaWtlICIqJGRpcioiKSB7ICRlbnY6UGF0aCA9ICIkZGlyOyRlbnY6UGF0aCIgfQogICAgICByZXR1cm4gJHRydWUKICAgIH0KICB9CiAgcmV0dXJuICRmYWxzZQp9CgpmdW5jdGlvbiBUZXN0LUdpdCB7CiAgdHJ5IHsgZ2l0IC0tdmVyc2lvbiAyPiRudWxsIHwgT3V0LU51bGw7IGlmICgkTEFTVEVYSVRDT0RFIC1lcSAwKSB7IHJldHVybiAkdHJ1ZSB9IH0gY2F0Y2ggeyB9CiAgJGdpdEV4ZSA9ICIkZW52OlByb2dyYW1GaWxlc1xHaXRcYmluXGdpdC5leGUiCiAgaWYgKFRlc3QtUGF0aCAkZ2l0RXhlKSB7CiAgICAkZGlyID0gU3BsaXQtUGF0aCAkZ2l0RXhlCiAgICBpZiAoJGVudjpQYXRoIC1ub3RsaWtlICIqJGRpcioiKSB7ICRlbnY6UGF0aCA9ICIkZGlyOyRlbnY6UGF0aCIgfQogICAgcmV0dXJuICR0cnVlCiAgfQogIHJldHVybiAkZmFsc2UKfQoKZnVuY3Rpb24gSW5zdGFsbC1XaXRoV2luZ2V0KCRpZCwgJGxhYmVsKSB7CiAgJHdpbmdldCA9IEdldC1Db21tYW5kIHdpbmdldCAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZQogIGlmICgtbm90ICR3aW5nZXQpIHsgV3JpdGUtV2FybiAi6YCZ5Y+w6Zu76IWm5rKS5pyJIHdpbmdldO+8jOaUueeUqOebtOaOpeS4i+i8ieWuieijneOAgiI7IHJldHVybiAkZmFsc2UgfQogIFdyaXRlLUluZm8gIueUqCB3aW5nZXQg5a6J6KOdICRsYWJlbCDigKbvvIjlj6/og73pnIDopoHkuIDlhanliIbpkJjvvIkiCiAgdHJ5IHsKICAgIHdpbmdldCBpbnN0YWxsIC1lIC0taWQgJGlkIC0tYWNjZXB0LXNvdXJjZS1hZ3JlZW1lbnRzIC0tYWNjZXB0LXBhY2thZ2UtYWdyZWVtZW50cyAtLXNpbGVudAogICAgaWYgKCRMQVNURVhJVENPREUgLW5lIDApIHsgdGhyb3cgIndpbmdldCDlm57lgrPpjK/oqqTnorwgJExBU1RFWElUQ09ERSIgfQogICAgUmVmcmVzaC1QYXRoCiAgICByZXR1cm4gJHRydWUKICB9IGNhdGNoIHsKICAgIFdyaXRlLVdhcm4gIndpbmdldCDlronoo50gJGxhYmVsIOWkseaVl++8miQoJF8uRXhjZXB0aW9uLk1lc3NhZ2UpIgogICAgcmV0dXJuICRmYWxzZQogIH0KfQoKZnVuY3Rpb24gSW5zdGFsbC1QeXRob25GYWxsYmFjayB7CiAgJHVybCAgPSAiaHR0cHM6Ly93d3cucHl0aG9uLm9yZy9mdHAvcHl0aG9uLzMuMTIuNy9weXRob24tMy4xMi43LWFtZDY0LmV4ZSIKICAkZGVzdCA9IEpvaW4tUGF0aCAkZW52OlRFTVAgInB5dGhvbi0zLjEyLjctYW1kNjQuZXhlIgogIFdyaXRlLUluZm8gIuebtOaOpeS4i+i8iSBQeXRob24g5a6Y5pa55a6J6KOd5qqUIOKApiIKICBbTmV0LlNlcnZpY2VQb2ludE1hbmFnZXJdOjpTZWN1cml0eVByb3RvY29sID0gW05ldC5TZWN1cml0eVByb3RvY29sVHlwZV06OlRsczEyCiAgSW52b2tlLVdlYlJlcXVlc3QgLVVyaSAkdXJsIC1PdXRGaWxlICRkZXN0IC1Vc2VCYXNpY1BhcnNpbmcKICBXcml0ZS1JbmZvICLpnZzpu5jlronoo50gUHl0aG9uIDMuMTIg4oCmIgogIFN0YXJ0LVByb2Nlc3MgLUZpbGVQYXRoICRkZXN0IC1Bcmd1bWVudExpc3QgIi9xdWlldCBJbnN0YWxsQWxsVXNlcnM9MSBQcmVwZW5kUGF0aD0xIEluY2x1ZGVfdGVzdD0wIiAtV2FpdAogIFJlbW92ZS1JdGVtICRkZXN0IC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlCiAgUmVmcmVzaC1QYXRoCn0KCmZ1bmN0aW9uIEluc3RhbGwtR2l0RmFsbGJhY2sgewogICR1cmwgID0gImh0dHBzOi8vZ2l0aHViLmNvbS9naXQtZm9yLXdpbmRvd3MvZ2l0L3JlbGVhc2VzL2Rvd25sb2FkL3YyLjQ3LjEud2luZG93cy4xL0dpdC0yLjQ3LjEtNjQtYml0LmV4ZSIKICAkZGVzdCA9IEpvaW4tUGF0aCAkZW52OlRFTVAgIkdpdC0yLjQ3LjEtNjQtYml0LmV4ZSIKICBXcml0ZS1JbmZvICLnm7TmjqXkuIvovIkgR2l0IOWuieijneaqlCDigKYiCiAgW05ldC5TZXJ2aWNlUG9pbnRNYW5hZ2VyXTo6U2VjdXJpdHlQcm90b2NvbCA9IFtOZXQuU2VjdXJpdHlQcm90b2NvbFR5cGVdOjpUbHMxMgogIEludm9rZS1XZWJSZXF1ZXN0IC1VcmkgJHVybCAtT3V0RmlsZSAkZGVzdCAtVXNlQmFzaWNQYXJzaW5nCiAgV3JpdGUtSW5mbyAi6Z2c6buY5a6J6KOdIEdpdCDigKYiCiAgU3RhcnQtUHJvY2VzcyAtRmlsZVBhdGggJGRlc3QgLUFyZ3VtZW50TGlzdCAiL1ZFUllTSUxFTlQgL05PUkVTVEFSVCIgLVdhaXQKICBSZW1vdmUtSXRlbSAkZGVzdCAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZQogIFJlZnJlc2gtUGF0aAp9CgojIC0tLS0gMC4g57O757Wx566h55CG5ZOh5qyK6ZmQ77yI5o6S56iL5Zmo6ZyA6KaB77yJIC0tLS0KJGlzQWRtaW4gPSAoW1NlY3VyaXR5LlByaW5jaXBhbC5XaW5kb3dzUHJpbmNpcGFsXVtTZWN1cml0eS5QcmluY2lwYWwuV2luZG93c0lkZW50aXR5XTo6R2V0Q3VycmVudCgpKS5Jc0luUm9sZShbU2VjdXJpdHkuUHJpbmNpcGFsLldpbmRvd3NCdWlsdEluUm9sZV06OkFkbWluaXN0cmF0b3IpCmlmICgtbm90ICRpc0FkbWluKSB7CiAgaWYgKCRQU0NvbW1hbmRQYXRoKSB7CiAgICBXcml0ZS1Ib3N0ICLpnIDopoHns7vntbHnrqHnkIblk6HmrIrpmZDvvIzmraPlnKjph43mlrDku6XnrqHnkIblk6HouqvliIbllZ/li5XvvIjmnIPot7Plh7ogVUFDIOipouWVj++8ieKApiIKICAgIFN0YXJ0LVByb2Nlc3MgcG93ZXJzaGVsbC5leGUgLUFyZ3VtZW50TGlzdCAiLU5vUHJvZmlsZSAtRXhlY3V0aW9uUG9saWN5IEJ5cGFzcyAtRmlsZSBgIiRQU0NvbW1hbmRQYXRoYCIiIC1WZXJiIFJ1bkFzCiAgfSBlbHNlIHsKICAgIFdyaXRlLUhvc3QgIumcgOimgeezu+e1seeuoeeQhuWToeasiumZkO+8jOato+WcqOmHjeaWsOS7peeuoeeQhuWToei6q+WIhuWVn+WLle+8iOacg+i3s+WHuiBVQUMg6Kmi5ZWP77yJ4oCmIgogICAgU3RhcnQtUHJvY2VzcyBwb3dlcnNoZWxsLmV4ZSAtQXJndW1lbnRMaXN0ICItTm9Qcm9maWxlIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1Db21tYW5kIGAiaXJtIGh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9KYXNvbld1ODE3NzgxOC9TdG9ja19Cb2FyZC9tYWluL3NjcmlwdHMvaW5zdGFsbC1hbGwucHMxIHwgaWV4YCIiIC1WZXJiIFJ1bkFzCiAgfQogIGV4aXQKfQoKV3JpdGUtSG9zdCAiU3RvY2sgQm9hcmQg6Ieq5YuV5aCx5YO5IOKAlCDkuIDpjbXlronoo53plovlp4siIC1Gb3JlZ3JvdW5kQ29sb3IgR3JlZW4KCiMgLS0tLSAxLiBQeXRob24gLS0tLQpXcml0ZS1TdGVwICLmqqLmn6UgUHl0aG9uIDMiCmlmIChUZXN0LVB5dGhvbikgewogIFdyaXRlLU9rICJQeXRob24g5bey5a6J6KOd77yaJChweXRob24gLS12ZXJzaW9uIDI+JG51bGwpJChpZiAoLW5vdCAkPykgeyBweSAtMyAtLXZlcnNpb24gfSkiCn0gZWxzZSB7CiAgV3JpdGUtSW5mbyAi5om+5LiN5YiwIFB5dGhvbu+8jOmWi+Wni+WuieijneKApiIKICBpZiAoLW5vdCAoSW5zdGFsbC1XaXRoV2luZ2V0ICJQeXRob24uUHl0aG9uLjMuMTIiICJQeXRob24gMy4xMiIpKSB7IEluc3RhbGwtUHl0aG9uRmFsbGJhY2sgfQogIGlmICgtbm90IChUZXN0LVB5dGhvbikpIHsgdGhyb3cgIlB5dGhvbiDlronoo53lvozku43mib7kuI3liLDvvIzoq4vmiYvli5Xlronoo50gaHR0cHM6Ly93d3cucHl0aG9uLm9yZy9kb3dubG9hZHMv77yI5Yu+6YG4IEFkZCBweXRob24uZXhlIHRvIFBBVEjvvInlvozlho3ot5HkuIDmrKHjgIIiIH0KICBXcml0ZS1PayAiUHl0aG9uIOWuieijneWujOaIkO+8miQocHl0aG9uIC0tdmVyc2lvbiAyPiRudWxsKSIKfQoKIyAtLS0tIDIuIEdpdCAtLS0tCldyaXRlLVN0ZXAgIuaqouafpSBHaXQiCmlmIChUZXN0LUdpdCkgewogIFdyaXRlLU9rICJHaXQg5bey5a6J6KOd77yaJChnaXQgLS12ZXJzaW9uKSIKfSBlbHNlIHsKICBXcml0ZS1JbmZvICLmib7kuI3liLAgR2l077yM6ZaL5aeL5a6J6KOd4oCmIgogIGlmICgtbm90IChJbnN0YWxsLVdpdGhXaW5nZXQgIkdpdC5HaXQiICJHaXQiKSkgeyBJbnN0YWxsLUdpdEZhbGxiYWNrIH0KICBpZiAoLW5vdCAoVGVzdC1HaXQpKSB7IHRocm93ICJHaXQg5a6J6KOd5b6M5LuN5om+5LiN5Yiw77yM6KuL5omL5YuV5a6J6KOdIGh0dHBzOi8vZ2l0LXNjbS5jb20vZG93bmxvYWQvd2luIOW+jOWGjei3keS4gOasoeOAgiIgfQogIFdyaXRlLU9rICJHaXQg5a6J6KOd5a6M5oiQ77yaJChnaXQgLS12ZXJzaW9uKSIKfQoKIyAtLS0tIDMuIOaLieWPlueoi+W8j+acrOmrlCAtLS0tCldyaXRlLVN0ZXAgIuaLieWPliBTdG9ja19Cb2FyZCDnqIvlvI/mnKzpq5QiCmlmIChUZXN0LVBhdGggKEpvaW4tUGF0aCAkVGFyZ2V0RGlyICIuZ2l0IikpIHsKICBXcml0ZS1JbmZvICLlt7LmnIkgJFRhcmdldERpcu+8jOabtOaWsOWIsOacgOaWsOeJiOKApiIKICBnaXQgLUMgJFRhcmdldERpciBwdWxsIC0tZmYtb25seQogIGlmICgkTEFTVEVYSVRDT0RFIC1uZSAwKSB7IFdyaXRlLVdhcm4gImdpdCBwdWxsIOWkseaVl++8iOWPr+iDveacieacrOapn+S/ruaUue+8ie+8jOe5vOe6jOeUqOePvuacieaqlOahiOWuieijneOAgiIgfQp9IGVsc2VpZiAoVGVzdC1QYXRoICRUYXJnZXREaXIpIHsKICB0aHJvdyAiJFRhcmdldERpciDlt7LlrZjlnKjkvYbkuI3mmK8gR2l0IOWEsuWtmOW6q++8jOiri+WFiOaKiuWug+aUueWQjeaIluWIquaOieWGjei3keS4gOasoeOAgiIKfSBlbHNlIHsKICBnaXQgY2xvbmUgJFJlcG9VcmwgJFRhcmdldERpcgogIGlmICgkTEFTVEVYSVRDT0RFIC1uZSAwKSB7IHRocm93ICJnaXQgY2xvbmUg5aSx5pWX77yM6KuL5qqi5p+l57ay6Lev5b6M5YaN6LeR5LiA5qyh44CCIiB9Cn0KaWYgKC1ub3QgKFRlc3QtUGF0aCAoSm9pbi1QYXRoICRUYXJnZXREaXIgImZldGNoX3ByaWNlcy5weSIpKSkgeyB0aHJvdyAi56iL5byP5pys6auU5ouJ5Y+W5b6M5om+5LiN5YiwIGZldGNoX3ByaWNlcy5wee+8jOiri+aqouafpSAkVGFyZ2V0RGlyIOaYr+WQpuWujOaVtOOAgiIgfQpXcml0ZS1PayAi56iL5byP5pys6auU5ZyoICRUYXJnZXREaXIiCgojIC0tLS0gNC4g5bu656uL5o6S56iLIC0tLS0KV3JpdGUtU3RlcCAi5bu656uL5bel5L2c5o6S56iL5Zmo5o6S56iLIgokc2V0dXBTY3JpcHQgPSBKb2luLVBhdGggJFRhcmdldERpciAic2NyaXB0c1xzZXR1cC13aW5kb3dzLnBzMSIKaWYgKC1ub3QgKFRlc3QtUGF0aCAkc2V0dXBTY3JpcHQpKSB7IHRocm93ICLmib7kuI3liLAgJHNldHVwU2NyaXB077yM56iL5byP5pys6auU5Y+v6IO95LiN5a6M5pW044CCIiB9CiMg5rOo5oSP77yaV2luZG93cyDpoJDoqK3ln7fooYzljp/liYfmmK8gUmVzdHJpY3RlZO+8jOebtOaOpeWRvOWPqyAucHMxIOaqlOacg+iiq+aTiwojIO+8iOOAjOWboOeCuumAmeWAi+ezu+e1seS4iuW3suWBnOeUqOaMh+S7pOeivOWft+ihjOOAje+8ie+8jOaJgOS7peaUueeUqCBCeXBhc3Mg5Zau5qyh5Z+36KGM44CCCiYgcG93ZXJzaGVsbC5leGUgLUV4ZWN1dGlvblBvbGljeSBCeXBhc3MgLUZpbGUgJHNldHVwU2NyaXB0CgojIC0tLS0gNS4g56uL5Yi76amX6K2J77ya6LeR5LiA5qyh5oqT5YO5IC0tLS0KV3JpdGUtU3RlcCAi6amX6K2J77ya56uL5Yi76LeR5LiA5qyh5oqT5YO5IgokYmF0UGF0aCA9IEpvaW4tUGF0aCAkVGFyZ2V0RGlyICJzY3JpcHRzXHJ1bi1sb2NhbC5iYXQiCmNtZCAvYyAiYCIkYmF0UGF0aGAiIgokcHJpY2VzUGF0aCA9IEpvaW4tUGF0aCAkVGFyZ2V0RGlyICJwcmljZXMuanNvbiIKaWYgKFRlc3QtUGF0aCAkcHJpY2VzUGF0aCkgewogICRkYXRhID0gR2V0LUNvbnRlbnQgJHByaWNlc1BhdGggLVJhdyB8IENvbnZlcnRGcm9tLUpzb24KICBmb3JlYWNoICgkcCBpbiAkZGF0YS5wcmljZXMpIHsKICAgIFdyaXRlLU9rICIkKCRwLnN5bWJvbCkgJCgkcC5uYW1lKe+8miQoJHAucHJpY2Up77yI5YmN5pS2ICQoJHAucHJldkNsb3NlKe+8jOWgseWDueaXpSAkKCRwLnF1b3RlRGF0ZSnvvIkiCiAgfQp9IGVsc2UgewogIFdyaXRlLVdhcm4gIuaykueUoueUnyBwcmljZXMuanNvbu+8jOiri+eciyAlVVNFUlBST0ZJTEUlXExvZ3Ncc3RvY2stcHJpY2UtZmV0Y2gubG9nIOeahOmMr+iqpOioiuaBr+OAgiIKfQoKIyAtLS0tIDYuIOe4vee1kCAtLS0tCldyaXRlLVN0ZXAgIuWuieijneWujOaIkCIKJHRhc2sgPSBHZXQtU2NoZWR1bGVkVGFzayAtVGFza05hbWUgJFRhc2tOYW1lIC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlCmlmICgkdGFzaykgeyBXcml0ZS1PayAi5o6S56iL5bey5bu656uL77yaJFRhc2tOYW1l77yI54uA5oWL77yaJCgkdGFzay5TdGF0ZSnvvIkiIH0KZWxzZSB7IFdyaXRlLVdhcm4gIuaOkueoi+aykuW7uueri+aIkOWKn++8jOiri+aJi+WLleWft+ihjCAkc2V0dXBTY3JpcHQg55yL6Yyv6Kqk6KiK5oGv44CCIiB9CldyaXRlLUhvc3QgIiIKV3JpdGUtSG9zdCAiICDnqIvlvI/nm67pjITvvJokVGFyZ2V0RGlyIgpXcml0ZS1Ib3N0ICIgIOWgseWDueaqlOahiO+8miRwcmljZXNQYXRoIgpXcml0ZS1Ib3N0ICIgIOWft+ihjOe0gOmMhO+8miRlbnY6VVNFUlBST0ZJTEVcTG9nc1xzdG9jay1wcmljZS1mZXRjaC5sb2ciCldyaXRlLUhvc3QgIiAg5LiL5qyh6Ieq5YuV5Z+36KGM77ya5Lqk5piT5pelIDA5OjAwLTEzOjMwIOavjyAxMCDliIbpkJjjgIExNDowMCDmlLbnm6TlrprnqL8iCldyaXRlLUhvc3QgIiAg5omL5YuV5ris6Kmm77ya6bue5YWp5LiLICRiYXRQYXRoIgpXcml0ZS1Ib3N0ICIiCldyaXRlLUhvc3QgIuWujOaIkO+8gembu+iFpumWi+iRl+Wwseacg+iHquWLleabtOaWsOWgseWDueOAgiIgLUZvcmVncm91bmRDb2xvciBHcmVlbgo=
+﻿# Stock Board 自動報價 — Windows 一鍵安裝腳本（全自動）
+#
+# 用法（以系統管理員身分開 PowerShell，貼上下面這行即可）：
+#   irm https://raw.githubusercontent.com/JasonWu8177818/Stock_Board/main/scripts/install-all.ps1 | iex
+#
+# 它會依序做完：
+#   1. 檢查是否為系統管理員，不是就自動要求提升權限（UAC）
+#   2. 檢測 Python 3，沒有就安裝（先試 winget，失敗改直接下載官方安裝檔）
+#   3. 檢測 Git，沒有就安裝（先試 winget，失敗改直接下載）
+#   4. 從 GitHub 拉取 Stock_Board 程式本體（已有就 git pull 更新）
+#   5. 建立工作排程器排程（週一至週五 09:00-13:30 每 10 分鐘、14:00 各跑一次）
+#   6. 立刻手動跑一次抓價，並印出報價驗證
+# 全程不需要手動裝任何東西，裝完直接可用。
+
+$ErrorActionPreference = "Stop"
+chcp 65001 | Out-Null
+
+$RepoUrl  = "https://github.com/JasonWu8177818/Stock_Board.git"
+$TargetDir = Join-Path $env:USERPROFILE "Stock_Board"
+$TaskName  = "StockBoardPriceFetch"
+
+function Write-Step($msg) { Write-Host ""; Write-Host "== $msg ==" -ForegroundColor Cyan }
+function Write-Ok($msg)   { Write-Host "  [OK] $msg" -ForegroundColor Green }
+function Write-Info($msg) { Write-Host "  $msg" }
+function Write-Warn($msg) { Write-Host "  [注意] $msg" -ForegroundColor Yellow }
+
+function Refresh-Path {
+  $machine = [Environment]::GetEnvironmentVariable("Path", "Machine")
+  $user    = [Environment]::GetEnvironmentVariable("Path", "User")
+  $env:Path = "$machine;$user"
+}
+
+function Test-Python {
+  foreach ($cmd in @("python", "py")) {
+    try {
+      $v = & $cmd --version 2>$null
+      if ($LASTEXITCODE -eq 0 -and $v -match "Python 3\.(\d+)") { return $true }
+    } catch { }
+  }
+  foreach ($p in @("$env:LOCALAPPDATA\Programs\Python\Python312\python.exe",
+                   "$env:ProgramFiles\Python312\python.exe",
+                   "$env:ProgramFiles\Python311\python.exe")) {
+    if (Test-Path $p) {
+      $dir = Split-Path $p
+      if ($env:Path -notlike "*$dir*") { $env:Path = "$dir;$env:Path" }
+      return $true
+    }
+  }
+  return $false
+}
+
+function Test-Git {
+  try { git --version 2>$null | Out-Null; if ($LASTEXITCODE -eq 0) { return $true } } catch { }
+  $gitExe = "$env:ProgramFiles\Git\bin\git.exe"
+  if (Test-Path $gitExe) {
+    $dir = Split-Path $gitExe
+    if ($env:Path -notlike "*$dir*") { $env:Path = "$dir;$env:Path" }
+    return $true
+  }
+  return $false
+}
+
+function Install-WithWinget($id, $label) {
+  $winget = Get-Command winget -ErrorAction SilentlyContinue
+  if (-not $winget) { Write-Warn "這台電腦沒有 winget，改用直接下載安裝。"; return $false }
+  Write-Info "用 winget 安裝 $label …（可能需要一兩分鐘）"
+  try {
+    winget install -e --id $id --accept-source-agreements --accept-package-agreements --silent
+    if ($LASTEXITCODE -ne 0) { throw "winget 回傳錯誤碼 $LASTEXITCODE" }
+    Refresh-Path
+    return $true
+  } catch {
+    Write-Warn "winget 安裝 $label 失敗：$($_.Exception.Message)"
+    return $false
+  }
+}
+
+function Install-PythonFallback {
+  $url  = "https://www.python.org/ftp/python/3.12.7/python-3.12.7-amd64.exe"
+  $dest = Join-Path $env:TEMP "python-3.12.7-amd64.exe"
+  Write-Info "直接下載 Python 官方安裝檔 …"
+  [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+  Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing
+  Write-Info "靜默安裝 Python 3.12 …"
+  Start-Process -FilePath $dest -ArgumentList "/quiet InstallAllUsers=1 PrependPath=1 Include_test=0" -Wait
+  Remove-Item $dest -ErrorAction SilentlyContinue
+  Refresh-Path
+}
+
+function Install-GitFallback {
+  $url  = "https://github.com/git-for-windows/git/releases/download/v2.47.1.windows.1/Git-2.47.1-64-bit.exe"
+  $dest = Join-Path $env:TEMP "Git-2.47.1-64-bit.exe"
+  Write-Info "直接下載 Git 安裝檔 …"
+  [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+  Invoke-WebRequest -Uri $url -OutFile $dest -UseBasicParsing
+  Write-Info "靜默安裝 Git …"
+  Start-Process -FilePath $dest -ArgumentList "/VERYSILENT /NORESTART" -Wait
+  Remove-Item $dest -ErrorAction SilentlyContinue
+  Refresh-Path
+}
+
+# ---- 0. 系統管理員權限（排程器需要） ----
+$isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+if (-not $isAdmin) {
+  if ($PSCommandPath) {
+    Write-Host "需要系統管理員權限，正在重新以管理員身分啟動（會跳出 UAC 詢問）…"
+    Start-Process powershell.exe -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$PSCommandPath`"" -Verb RunAs
+  } else {
+    Write-Host "需要系統管理員權限，正在重新以管理員身分啟動（會跳出 UAC 詢問）…"
+    Start-Process powershell.exe -ArgumentList "-NoProfile -ExecutionPolicy Bypass -Command `"irm https://raw.githubusercontent.com/JasonWu8177818/Stock_Board/main/scripts/install-all.ps1 | iex`"" -Verb RunAs
+  }
+  exit
+}
+
+Write-Host "Stock Board 自動報價 — 一鍵安裝開始" -ForegroundColor Green
+
+# ---- 1. Python ----
+Write-Step "檢查 Python 3"
+if (Test-Python) {
+  Write-Ok "Python 已安裝：$(python --version 2>$null)$(if (-not $?) { py -3 --version })"
+} else {
+  Write-Info "找不到 Python，開始安裝…"
+  if (-not (Install-WithWinget "Python.Python.3.12" "Python 3.12")) { Install-PythonFallback }
+  if (-not (Test-Python)) { throw "Python 安裝後仍找不到，請手動安裝 https://www.python.org/downloads/（勾選 Add python.exe to PATH）後再跑一次。" }
+  Write-Ok "Python 安裝完成：$(python --version 2>$null)"
+}
+
+# ---- 2. Git ----
+Write-Step "檢查 Git"
+if (Test-Git) {
+  Write-Ok "Git 已安裝：$(git --version)"
+} else {
+  Write-Info "找不到 Git，開始安裝…"
+  if (-not (Install-WithWinget "Git.Git" "Git")) { Install-GitFallback }
+  if (-not (Test-Git)) { throw "Git 安裝後仍找不到，請手動安裝 https://git-scm.com/download/win 後再跑一次。" }
+  Write-Ok "Git 安裝完成：$(git --version)"
+}
+
+# ---- 3. 拉取程式本體 ----
+Write-Step "拉取 Stock_Board 程式本體"
+if (Test-Path (Join-Path $TargetDir ".git")) {
+  Write-Info "已有 $TargetDir，更新到最新版…"
+  git -C $TargetDir pull --ff-only
+  if ($LASTEXITCODE -ne 0) { Write-Warn "git pull 失敗（可能有本機修改），繼續用現有檔案安裝。" }
+} elseif (Test-Path $TargetDir) {
+  throw "$TargetDir 已存在但不是 Git 儲存庫，請先把它改名或刪掉再跑一次。"
+} else {
+  git clone $RepoUrl $TargetDir
+  if ($LASTEXITCODE -ne 0) { throw "git clone 失敗，請檢查網路後再跑一次。" }
+}
+if (-not (Test-Path (Join-Path $TargetDir "fetch_prices.py"))) { throw "程式本體拉取後找不到 fetch_prices.py，請檢查 $TargetDir 是否完整。" }
+Write-Ok "程式本體在 $TargetDir"
+
+# ---- 4. 建立排程 ----
+Write-Step "建立工作排程器排程"
+$setupScript = Join-Path $TargetDir "scripts\setup-windows.ps1"
+if (-not (Test-Path $setupScript)) { throw "找不到 $setupScript，程式本體可能不完整。" }
+# 注意：Windows 預設執行原則是 Restricted，直接呼叫 .ps1 檔會被擋
+# （「因為這個系統上已停用指令碼執行」），所以改用 Bypass 單次執行。
+& powershell.exe -ExecutionPolicy Bypass -File $setupScript
+
+# ---- 5. 立刻驗證：跑一次抓價 ----
+Write-Step "驗證：立刻跑一次抓價"
+$batPath = Join-Path $TargetDir "scripts\run-local.bat"
+cmd /c "`"$batPath`""
+$pricesPath = Join-Path $TargetDir "prices.json"
+if (Test-Path $pricesPath) {
+  $data = Get-Content $pricesPath -Raw | ConvertFrom-Json
+  foreach ($p in $data.prices) {
+    Write-Ok "$($p.symbol) $($p.name)：$($p.price)（前收 $($p.prevClose)，報價日 $($p.quoteDate)）"
+  }
+} else {
+  Write-Warn "沒產生 prices.json，請看 %USERPROFILE%\Logs\stock-price-fetch.log 的錯誤訊息。"
+}
+
+# ---- 6. 總結 ----
+Write-Step "安裝完成"
+$task = Get-ScheduledTask -TaskName $TaskName -ErrorAction SilentlyContinue
+if ($task) { Write-Ok "排程已建立：$TaskName（狀態：$($task.State)）" }
+else { Write-Warn "排程沒建立成功，請手動執行 $setupScript 看錯誤訊息。" }
+Write-Host ""
+Write-Host "  程式目錄：$TargetDir"
+Write-Host "  報價檔案：$pricesPath"
+Write-Host "  執行紀錄：$env:USERPROFILE\Logs\stock-price-fetch.log"
+Write-Host "  下次自動執行：交易日 09:00-13:30 每 10 分鐘、14:00 收盤定稿"
+Write-Host "  手動測試：點兩下 $batPath"
+Write-Host ""
+Write-Host "完成！電腦開著就會自動更新報價。" -ForegroundColor Green
