@@ -40,6 +40,18 @@ Actions 需要 `permissions: contents: write` 才能 push，workflow 已設定�
 
 ## Windows 本機版
 
+### 一鍵安裝（推薦）
+
+以**系統管理員身分**開 PowerShell，貼上這行，剩下的全部自動：檢測 Python/Git、缺的幫你裝、拉程式、建排程、跑一次驗證。
+
+```powershell
+irm https://raw.githubusercontent.com/JasonWu8177818/Stock_Board/main/scripts/install-all.ps1 | iex
+```
+
+裝完會顯示報價（0050、00662）和排程狀態。程式裝在 `%USERPROFILE%\Stock_Board`，報價在 `prices.json`，log 在 `%USERPROFILE%\Logs\stock-price-fetch.log`。
+
+### 手動安裝
+
 先裝好兩樣東西：Python 3（[python.org 下載](https://www.python.org/downloads/)，安裝時勾選 **Add python.exe to PATH**）和 Git，接著：
 
 ```powershell
