@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-05T05:09:26.237659Z",
+  "generatedAt": "2026-12-07T09:08:19.819835Z",
   "source": "Yahoo Finance",
   "prices": [
     {
       "symbol": "0050",
       "name": "元大台灣50",
-      "price": 96.4,
-      "prevClose": 99.2,
-      "changePct": -2.82,
-      "quoteDate": "2026-12-04",
-      "stale": true,
-      "fetchedAt": "2026-12-05T05:09:26.237659Z"
+      "price": 91.65,
+      "prevClose": 96.4,
+      "changePct": -4.93,
+      "quoteDate": "2026-12-07",
+      "stale": false,
+      "fetchedAt": "2026-12-07T09:08:19.819835Z"
     },
     {
       "symbol": "00662",
       "name": "富邦NASDAQ-100",
-      "price": 22.85,
-      "prevClose": 23.25,
-      "changePct": -1.72,
-      "quoteDate": "2026-12-04",
-      "stale": true,
-      "fetchedAt": "2026-12-05T05:09:26.237659Z"
+      "price": 22.6,
+      "prevClose": 22.85,
+      "changePct": -1.09,
+      "quoteDate": "2026-12-07",
+      "stale": false,
+      "fetchedAt": "2026-12-07T09:08:19.819835Z"
     }
   ]
 }
