@@ -10,3 +10,5 @@
 {"symbol": "00662", "name": "富邦NASDAQ-100", "price": 22.6, "prevClose": 22.85, "changePct": -1.09, "quoteDate": "2026-12-07", "stale": true, "fetchedAt": "2026-12-07T18:52:31.610235Z"}
 {"symbol": "0050", "name": "元大台灣50", "price": 91.3, "prevClose": 91.65, "changePct": -0.38, "quoteDate": "2026-12-08", "stale": false, "fetchedAt": "2026-12-08T11:24:55.428140Z"}
 {"symbol": "00662", "name": "富邦NASDAQ-100", "price": 22.49, "prevClose": 22.6, "changePct": -0.49, "quoteDate": "2026-12-08", "stale": false, "fetchedAt": "2026-12-08T11:24:55.428140Z"}
+{"symbol": "0050", "name": "元大台灣50", "price": 91.3, "prevClose": 91.65, "changePct": -0.38, "quoteDate": "2026-12-08", "stale": true, "fetchedAt": "2026-12-08T17:56:22.480280Z"}
+{"symbol": "00662", "name": "富邦NASDAQ-100", "price": 22.49, "prevClose": 22.6, "changePct": -0.49, "quoteDate": "2026-12-08", "stale": true, "fetchedAt": "2026-12-08T17:56:22.480280Z"}
