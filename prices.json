@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:32:41.323186Z",
+  "generatedAt": "2026-12-28T15:57:46.481798Z",
   "source": "Yahoo Finance",
   "prices": [
     {
@@ -10,7 +10,7 @@
       "changePct": -0.45,
       "quoteDate": "2026-12-28",
       "stale": false,
-      "fetchedAt": "2026-12-28T07:32:41.323186Z"
+      "fetchedAt": "2026-12-28T15:57:46.481798Z"
     },
     {
       "symbol": "00662",
@@ -20,7 +20,7 @@
       "changePct": -0.34,
       "quoteDate": "2026-12-28",
       "stale": false,
-      "fetchedAt": "2026-12-28T07:32:41.323186Z"
+      "fetchedAt": "2026-12-28T15:57:46.481798Z"
     }
   ]
 }
